@@ -1,0 +1,14 @@
+:root {
+  --card-background: #ffffff;
+  --card-hover-background: #f9fafb;
+  --border-color: #e5e7eb;
+  --text-color: #111827;
+  --muted-text-color: #6b7280;
+  --primary-button-background: #111827;
+  --primary-button-text: #ffffff;
+  --secondary-button-background: #f3f4f6;
+  --secondary-button-text: #374151;
+  --destructive-color: #ef4444;
+  --destructive-background: #fee2e2;
+  --transition-duration: 300ms;
+}
